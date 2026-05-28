@@ -1,3 +1,4 @@
+release_repo_url: git@github.com:husarion/husarion_controllers-release.git
 tracks:
   jazzy:
     actions:
